@@ -9,9 +9,9 @@ redirect_from:
 
 ## About me
 
-I am Junteng Liu (刘俊腾), a first-year Ph.D. candidate at the [HKUST NLP Group](https://hkust.edu.hk/), [Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/). I graduated from [Shanghai Jiao Tong University (SJTU)](https://en.sjtu.edu.cn/) in June 2024. My research focuses on **natural language processing** and **machine learning**.
+I am Junteng Liu, a first-year Ph.D. candidate at the HKUST NLP Group, Hong Kong University of Science and Technology (HKUST). I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on **natural language processing** and **machine learning**.
 
-I am fortunate to be advised by [Professor Junxian He](https://jxhe.github.io/), who also advised me during my undergraduate studies at SJTU.
+I am advised by Professor Junxian He, who leads the HKUST NLP Group and also advised me during my undergraduate studies at SJTU.
 
 ## Academic background
 
@@ -28,15 +28,15 @@ I am fortunate to be advised by [Professor Junxian He](https://jxhe.github.io/),
 
 ## Research experience
 
-- **Research Intern**, [MINIMAX](https://www.minimaxi.com/), February 2025 – Present
-- **Research Intern**, [Tencent WXG](https://www.tencent.com/), June 2024 – September 2024
-  - Advisor: [Zifei Shan](https://www.tencent.com/)
-- **Research Intern**, [Shanghai AI Lab](https://www.shlab.org.cn/), June 2023 – December 2023
-  - Advisor: [Prof. Yu Cheng](https://www.shlab.org.cn/)
+- **Research Intern**, MINIMAX, February 2025 – Present
+- **Research Intern**, Tencent WXG, June 2024 – September 2024
+  - Advisor: Zifei Shan
+- **Research Intern**, Shanghai AI Lab, June 2023 – December 2023
+  - Advisor: Prof. Yu Cheng
 
 ## Honors and awards
 
-- **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University
+- **Zhiyuan Honor Scholarship**, awarded by Shanghai Jiao Tong University
 
 ## Publications
 
