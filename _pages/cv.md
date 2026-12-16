@@ -12,8 +12,7 @@ redirect_from:
 Education
 ======
 * Ph.D. in Computer Science, Hong Kong University of Science and Technology, 2024–Present
-  * NLP Group, Department of Computer Science and Engineering
-  * Advisor: Professor Junxian He
+  * NLP Group; advisor: Professor Junxian He
 * B.Eng., Shanghai Jiao Tong University, 2020–2024
   * Graduated June 2024
   * Recipient of the Zhiyuan Honor Scholarship
